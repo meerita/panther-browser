@@ -57,7 +57,7 @@ sys-locale = "0.3"
 thiserror = "2"
 unic-langid = "0.9"
 url = "2"
-wgpu = "30"
+wgpu = "31"
 winit = "0.30"
 
 [workspace.lints.rust]
